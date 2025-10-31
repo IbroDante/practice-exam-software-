@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="card">
+        <div class="card-header bg-primary text-white">
+            <h3 class="mb-0">Exam Results</h3>
+        </div>
+        
+        <div class="card-body">
+            <div class="row mb-4">
+                <div class="col-md-4 text-center">
+                    <h2 class="display-4">{{ score }}/{{ total }}</h2>
+                    <p class="lead">Final Score</p>
+                </div>
+                <div class="col-md-8">
+                    <dl class="row">
+                        <dt class="col-sm-4">Time Taken:</dt>
+                        <dd class="col-sm-8">{{ duration }} minutes</dd>
+                        
+                        <dt class="col-sm-4">Correct Answers:</dt>
+                        <dd class="col-sm-8">{{ score }}</dd>
+                        
+                        <dt class="col-sm-4">Accuracy:</dt>
+                        <dd class="col-sm-8">{{ ((score/total)*100)|round(1) }}%</dd>
+                    </dl>
+                </div>
+            </div>
+
+            <h5 class="mb-3">Question Review</h5>
+            <div class="accordion" id="reviewAccordion">
+                {% for result in results %}
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="heading{{ loop.index }}">
+                        <button class="accordion-button {% if not result.correct %}bg-danger text-white{% endif %}" 
+                                type="button" data-bs-toggle="collapse" 
+                                data-bs-target="#collapse{{ loop.index }}">
+                            Question {{ loop.index }}: 
+                            {% if result.correct %}Correct{% else %}Incorrect{% endif %}
+                        </button>
+                    </h2>
+                    <div id="collapse{{ loop.index }}" class="accordion-collapse collapse">
+                        <div class="accordion-body">
+                            <p><strong>Your Answer:</strong> {{ result.user_answer }}</p>
+                            <p><strong>Correct Answer:</strong> {{ result.question.correct_answer }}</p>
+                            <div class="bg-light p-3 mt-3">
+                                {{ result.question.text }}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+
+            <div class="mt-4 d-flex justify-content-between">
+                <a href="{{ url_for('home') }}" class="btn btn-outline-secondary">
+                    Return Home
+                </a>
+                <a href="{{ url_for('practice_exam') }}" class="btn btn-primary">
+                    Retake Exam
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

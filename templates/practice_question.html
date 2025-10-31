@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h4>Question {{ current }} of {{ total }}</h4>
+        <div class="text-end">
+            <h4 id="timer" class="text-danger"></h4>
+            <small class="text-muted">Time Remaining</small>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-body">
+            <h5 class="card-title">{{ question.text }}</h5>
+            <form method="POST">
+                <div class="list-group list-group-flush">
+                    {% for option in ['A', 'B', 'C', 'D'] %}
+                    <label class="list-group-item">
+                        <input class="form-check-input me-3" type="radio" 
+                               name="answer" value="{{ option }}" required>
+                        <strong>{{ option }}.</strong> {{ question['option_' + option|lower] }}
+                    </label>
+                    {% endfor %}
+                </div>
+                
+                <div class="mt-4 d-flex justify-content-between">
+                    <button type="button" class="btn btn-secondary" onclick="history.back()">
+                        Previous
+                    </button>
+                    <button type="submit" class="btn btn-primary">
+                        {% if current == total %}Finish Exam{% else %}Next Question{% endif %}
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script>
+// Timer functionality
+const startTime = new Date("{{ config.start_time }}").getTime();
+const duration = {{ config.duration }} * 60 * 1000;
+
+function updateTimer() {
+    const now = new Date().getTime();
+    const remaining = duration - (now - startTime);
+    
+    if (remaining <= 0) {
+        window.location.href = "{{ url_for('practice_results') }}";
+        return;
+    }
+
+    const minutes = Math.floor((remaining % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((remaining % (1000 * 60)) / 1000);
+    
+    document.getElementById('timer').innerHTML = 
+        `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+}
+
+setInterval(updateTimer, 1000);
+updateTimer();
+</script>
+{% endblock %}

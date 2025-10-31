@@ -1,0 +1,268 @@
+2025-05-13 10:02:01,852 INFO Redis test: test_value
+2025-05-13 10:02:37,540 INFO Redis test: test_value
+2025-05-13 10:02:37,544 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-13 10:02:37,544 INFO [33mPress CTRL+C to quit[0m
+2025-05-13 10:02:37,544 INFO  * Restarting with watchdog (fsevents)
+2025-05-13 10:02:38,280 INFO Redis test: test_value
+2025-05-13 10:02:38,281 WARNING  * Debugger is active!
+2025-05-13 10:02:38,291 INFO  * Debugger PIN: 310-432-375
+2025-05-13 10:03:25,548 INFO 127.0.0.1 - - [13/May/2025 10:03:25] "[32mGET / HTTP/1.1[0m" 302 -
+2025-05-13 10:03:25,582 INFO 127.0.0.1 - - [13/May/2025 10:03:25] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2025-05-13 10:03:25,781 INFO 127.0.0.1 - - [13/May/2025 10:03:25] "GET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-05-13 10:03:25,783 INFO 127.0.0.1 - - [13/May/2025 10:03:25] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-05-13 10:03:26,029 INFO 127.0.0.1 - - [13/May/2025 10:03:26] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-05-13 10:03:26,058 INFO 127.0.0.1 - - [13/May/2025 10:03:26] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-05-13 10:04:08,272 INFO Redis test: test_value
+2025-05-13 10:04:08,279 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-13 10:04:08,279 INFO [33mPress CTRL+C to quit[0m
+2025-05-13 10:04:08,279 INFO  * Restarting with watchdog (fsevents)
+2025-05-13 10:04:09,006 INFO Redis test: test_value
+2025-05-13 10:04:09,008 WARNING  * Debugger is active!
+2025-05-13 10:04:09,017 INFO  * Debugger PIN: 310-432-375
+2025-05-13 10:04:10,957 INFO 127.0.0.1 - - [13/May/2025 10:04:10] "[35m[1mGET /login HTTP/1.1[0m" 500 -
+2025-05-13 10:04:11,042 INFO 127.0.0.1 - - [13/May/2025 10:04:11] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-05-13 10:04:11,043 INFO 127.0.0.1 - - [13/May/2025 10:04:11] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-05-13 10:04:11,140 INFO 127.0.0.1 - - [13/May/2025 10:04:11] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-05-13 10:04:11,162 INFO 127.0.0.1 - - [13/May/2025 10:04:11] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-05-13 10:04:54,063 INFO Redis test: test_value
+2025-05-13 10:04:54,066 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-13 10:04:54,066 INFO [33mPress CTRL+C to quit[0m
+2025-05-13 10:04:54,066 INFO  * Restarting with watchdog (fsevents)
+2025-05-13 10:04:54,831 INFO Redis test: test_value
+2025-05-13 10:04:54,833 WARNING  * Debugger is active!
+2025-05-13 10:04:54,841 INFO  * Debugger PIN: 310-432-375
+2025-05-13 10:04:56,937 INFO 127.0.0.1 - - [13/May/2025 10:04:56] "GET /login HTTP/1.1" 200 -
+2025-05-13 10:04:58,284 INFO RKXMupNVhqVKGGE8AAAA: Sending packet OPEN data {'sid': 'RKXMupNVhqVKGGE8AAAA', 'upgrades': ['websocket'], 'pingTimeout': 10000, 'pingInterval': 5000, 'maxPayload': 1000000}
+2025-05-13 10:04:58,286 INFO 127.0.0.1 - - [13/May/2025 10:04:58] "GET /socket.io/?EIO=4&transport=polling&t=PR8uzke HTTP/1.1" 200 -
+2025-05-13 10:04:58,313 INFO 127.0.0.1 - - [13/May/2025 10:04:58] "[32mGET /favicon.ico HTTP/1.1[0m" 302 -
+2025-05-13 10:04:58,313 INFO RKXMupNVhqVKGGE8AAAA: Received packet MESSAGE data 0
+2025-05-13 10:04:58,316 INFO RKXMupNVhqVKGGE8AAAA: Sending packet MESSAGE data 0{"sid":"leu_ci7uShqlQOtdAAAB"}
+2025-05-13 10:04:58,317 INFO 127.0.0.1 - - [13/May/2025 10:04:58] "POST /socket.io/?EIO=4&transport=polling&t=PR8uzkt&sid=RKXMupNVhqVKGGE8AAAA HTTP/1.1" 200 -
+2025-05-13 10:04:58,317 INFO RKXMupNVhqVKGGE8AAAA: Received request to upgrade to websocket
+2025-05-13 10:04:58,318 INFO 127.0.0.1 - - [13/May/2025 10:04:58] "GET /socket.io/?EIO=4&transport=polling&t=PR8uzkv&sid=RKXMupNVhqVKGGE8AAAA HTTP/1.1" 200 -
+2025-05-13 10:04:58,321 INFO 127.0.0.1 - - [13/May/2025 10:04:58] "GET /login HTTP/1.1" 200 -
+2025-05-13 10:04:58,326 INFO 127.0.0.1 - - [13/May/2025 10:04:58] "[35m[1mGET /socket.io/?EIO=4&transport=websocket&sid=RKXMupNVhqVKGGE8AAAA HTTP/1.1[0m" 500 -
+2025-05-13 10:05:13,305 INFO RKXMupNVhqVKGGE8AAAA: Received packet CLOSE data 
+2025-05-13 10:05:13,306 INFO 127.0.0.1 - - [13/May/2025 10:05:13] "POST /socket.io/?EIO=4&transport=polling&t=PR8v1PI&sid=RKXMupNVhqVKGGE8AAAA HTTP/1.1" 200 -
+2025-05-13 10:05:13,327 INFO 127.0.0.1 - - [13/May/2025 10:05:13] "[31m[1mGET /socket.io/?EIO=4&transport=polling&t=PR8uzlF&sid=RKXMupNVhqVKGGE8AAAA HTTP/1.1[0m" 400 -
+2025-05-13 10:05:14,455 INFO Mr9EE33LyJLYZgSRAAAC: Sending packet OPEN data {'sid': 'Mr9EE33LyJLYZgSRAAAC', 'upgrades': ['websocket'], 'pingTimeout': 10000, 'pingInterval': 5000, 'maxPayload': 1000000}
+2025-05-13 10:05:14,456 INFO 127.0.0.1 - - [13/May/2025 10:05:14] "GET /socket.io/?EIO=4&transport=polling&t=PR8v1hK HTTP/1.1" 200 -
+2025-05-13 10:05:14,459 INFO Mr9EE33LyJLYZgSRAAAC: Received packet MESSAGE data 0
+2025-05-13 10:05:14,459 INFO Mr9EE33LyJLYZgSRAAAC: Received request to upgrade to websocket
+2025-05-13 10:05:14,460 INFO 127.0.0.1 - - [13/May/2025 10:05:14] "GET /socket.io/?EIO=4&transport=polling&t=PR8v1hP.0&sid=Mr9EE33LyJLYZgSRAAAC HTTP/1.1" 200 -
+2025-05-13 10:05:14,460 INFO Mr9EE33LyJLYZgSRAAAC: Sending packet MESSAGE data 0{"sid":"YHBEYydabqzKbQohAAAD"}
+2025-05-13 10:05:14,460 INFO 127.0.0.1 - - [13/May/2025 10:05:14] "POST /socket.io/?EIO=4&transport=polling&t=PR8v1hP&sid=Mr9EE33LyJLYZgSRAAAC HTTP/1.1" 200 -
+2025-05-13 10:05:14,466 INFO 127.0.0.1 - - [13/May/2025 10:05:14] "[35m[1mGET /socket.io/?EIO=4&transport=websocket&sid=Mr9EE33LyJLYZgSRAAAC HTTP/1.1[0m" 500 -
+2025-05-13 10:05:29,467 INFO Mr9EE33LyJLYZgSRAAAC: Sending packet CLOSE data None
+2025-05-13 10:05:29,469 INFO 127.0.0.1 - - [13/May/2025 10:05:29] "[31m[1mGET /socket.io/?EIO=4&transport=polling&t=PR8v1hU&sid=Mr9EE33LyJLYZgSRAAAC HTTP/1.1[0m" 400 -
+2025-05-13 10:05:29,479 ERROR Invalid session Mr9EE33LyJLYZgSRAAAC (further occurrences of this error will be logged with level INFO)
+2025-05-13 10:05:29,479 INFO 127.0.0.1 - - [13/May/2025 10:05:29] "[31m[1mPOST /socket.io/?EIO=4&transport=polling&t=PR8v5M1&sid=Mr9EE33LyJLYZgSRAAAC HTTP/1.1[0m" 400 -
+2025-05-13 10:05:31,200 INFO ZpT-u28SNZciER-9AAAE: Sending packet OPEN data {'sid': 'ZpT-u28SNZciER-9AAAE', 'upgrades': ['websocket'], 'pingTimeout': 10000, 'pingInterval': 5000, 'maxPayload': 1000000}
+2025-05-13 10:05:31,201 INFO 127.0.0.1 - - [13/May/2025 10:05:31] "GET /socket.io/?EIO=4&transport=polling&t=PR8v5mw HTTP/1.1" 200 -
+2025-05-13 10:05:31,207 INFO ZpT-u28SNZciER-9AAAE: Received packet MESSAGE data 0
+2025-05-13 10:05:31,208 INFO ZpT-u28SNZciER-9AAAE: Sending packet MESSAGE data 0{"sid":"SJcckcHPRqpcZyY2AAAF"}
+2025-05-13 10:05:31,208 INFO 127.0.0.1 - - [13/May/2025 10:05:31] "POST /socket.io/?EIO=4&transport=polling&t=PR8v5n3&sid=ZpT-u28SNZciER-9AAAE HTTP/1.1" 200 -
+2025-05-13 10:05:31,209 INFO ZpT-u28SNZciER-9AAAE: Received request to upgrade to websocket
+2025-05-13 10:05:31,210 INFO 127.0.0.1 - - [13/May/2025 10:05:31] "GET /socket.io/?EIO=4&transport=polling&t=PR8v5n4&sid=ZpT-u28SNZciER-9AAAE HTTP/1.1" 200 -
+2025-05-13 10:05:31,217 INFO 127.0.0.1 - - [13/May/2025 10:05:31] "[35m[1mGET /socket.io/?EIO=4&transport=websocket&sid=ZpT-u28SNZciER-9AAAE HTTP/1.1[0m" 500 -
+2025-05-13 10:05:46,224 INFO ZpT-u28SNZciER-9AAAE: Sending packet CLOSE data None
+2025-05-13 10:05:46,225 INFO 127.0.0.1 - - [13/May/2025 10:05:46] "[31m[1mGET /socket.io/?EIO=4&transport=polling&t=PR8v5nD&sid=ZpT-u28SNZciER-9AAAE HTTP/1.1[0m" 400 -
+2025-05-13 10:05:46,256 INFO Invalid session ZpT-u28SNZciER-9AAAE
+2025-05-13 10:05:46,256 INFO 127.0.0.1 - - [13/May/2025 10:05:46] "[31m[1mPOST /socket.io/?EIO=4&transport=polling&t=PR8v9S0&sid=ZpT-u28SNZciER-9AAAE HTTP/1.1[0m" 400 -
+2025-05-13 10:05:48,605 INFO q0qZl0XoNMgSaHrmAAAG: Sending packet OPEN data {'sid': 'q0qZl0XoNMgSaHrmAAAG', 'upgrades': ['websocket'], 'pingTimeout': 10000, 'pingInterval': 5000, 'maxPayload': 1000000}
+2025-05-13 10:05:48,608 INFO 127.0.0.1 - - [13/May/2025 10:05:48] "GET /socket.io/?EIO=4&transport=polling&t=PR8vA0o HTTP/1.1" 200 -
+2025-05-13 10:05:48,644 INFO q0qZl0XoNMgSaHrmAAAG: Received packet MESSAGE data 0
+2025-05-13 10:05:48,645 INFO q0qZl0XoNMgSaHrmAAAG: Sending packet MESSAGE data 0{"sid":"MucIXtDO0GH09tfYAAAH"}
+2025-05-13 10:05:48,645 INFO 127.0.0.1 - - [13/May/2025 10:05:48] "POST /socket.io/?EIO=4&transport=polling&t=PR8vA1H&sid=q0qZl0XoNMgSaHrmAAAG HTTP/1.1" 200 -
+2025-05-13 10:05:48,646 INFO q0qZl0XoNMgSaHrmAAAG: Received request to upgrade to websocket
+2025-05-13 10:05:48,648 INFO 127.0.0.1 - - [13/May/2025 10:05:48] "GET /socket.io/?EIO=4&transport=polling&t=PR8vA1W&sid=q0qZl0XoNMgSaHrmAAAG HTTP/1.1" 200 -
+2025-05-13 10:05:48,651 INFO 127.0.0.1 - - [13/May/2025 10:05:48] "[35m[1mGET /socket.io/?EIO=4&transport=websocket&sid=q0qZl0XoNMgSaHrmAAAG HTTP/1.1[0m" 500 -
+2025-05-13 10:06:03,669 INFO q0qZl0XoNMgSaHrmAAAG: Sending packet CLOSE data None
+2025-05-13 10:06:03,671 INFO 127.0.0.1 - - [13/May/2025 10:06:03] "[31m[1mGET /socket.io/?EIO=4&transport=polling&t=PR8vA1t&sid=q0qZl0XoNMgSaHrmAAAG HTTP/1.1[0m" 400 -
+2025-05-13 10:06:03,685 INFO Invalid session q0qZl0XoNMgSaHrmAAAG
+2025-05-13 10:06:03,685 INFO 127.0.0.1 - - [13/May/2025 10:06:03] "[31m[1mPOST /socket.io/?EIO=4&transport=polling&t=PR8vDiU&sid=q0qZl0XoNMgSaHrmAAAG HTTP/1.1[0m" 400 -
+2025-05-13 10:06:05,203 INFO 8EH6V8J_HpqcdF8wAAAI: Sending packet OPEN data {'sid': '8EH6V8J_HpqcdF8wAAAI', 'upgrades': ['websocket'], 'pingTimeout': 10000, 'pingInterval': 5000, 'maxPayload': 1000000}
+2025-05-13 10:06:05,204 INFO 127.0.0.1 - - [13/May/2025 10:06:05] "GET /socket.io/?EIO=4&transport=polling&t=PR8vE4E HTTP/1.1" 200 -
+2025-05-13 10:06:05,209 INFO 8EH6V8J_HpqcdF8wAAAI: Received packet MESSAGE data 0
+2025-05-13 10:06:05,211 INFO 8EH6V8J_HpqcdF8wAAAI: Received request to upgrade to websocket
+2025-05-13 10:06:05,213 INFO 8EH6V8J_HpqcdF8wAAAI: Sending packet MESSAGE data 0{"sid":"n45jB7OhqyvrhIuxAAAJ"}
+2025-05-13 10:06:05,213 INFO 127.0.0.1 - - [13/May/2025 10:06:05] "POST /socket.io/?EIO=4&transport=polling&t=PR8vE4L&sid=8EH6V8J_HpqcdF8wAAAI HTTP/1.1" 200 -
+2025-05-13 10:06:05,216 INFO 127.0.0.1 - - [13/May/2025 10:06:05] "[35m[1mGET /socket.io/?EIO=4&transport=websocket&sid=8EH6V8J_HpqcdF8wAAAI HTTP/1.1[0m" 500 -
+2025-05-13 10:06:20,217 INFO 8EH6V8J_HpqcdF8wAAAI: Sending packet CLOSE data None
+2025-05-13 10:06:20,219 INFO 127.0.0.1 - - [13/May/2025 10:06:20] "[31m[1mGET /socket.io/?EIO=4&transport=polling&t=PR8vE4N&sid=8EH6V8J_HpqcdF8wAAAI HTTP/1.1[0m" 400 -
+2025-05-13 10:06:20,233 INFO Invalid session 8EH6V8J_HpqcdF8wAAAI
+2025-05-13 10:06:20,233 INFO 127.0.0.1 - - [13/May/2025 10:06:20] "[31m[1mPOST /socket.io/?EIO=4&transport=polling&t=PR8vHl4&sid=8EH6V8J_HpqcdF8wAAAI HTTP/1.1[0m" 400 -
+2025-05-13 10:06:21,199 INFO QAmHEoNS-RX7M_sbAAAK: Sending packet OPEN data {'sid': 'QAmHEoNS-RX7M_sbAAAK', 'upgrades': ['websocket'], 'pingTimeout': 10000, 'pingInterval': 5000, 'maxPayload': 1000000}
+2025-05-13 10:06:21,200 INFO 127.0.0.1 - - [13/May/2025 10:06:21] "GET /socket.io/?EIO=4&transport=polling&t=PR8vH-9 HTTP/1.1" 200 -
+2025-05-13 10:06:21,208 INFO QAmHEoNS-RX7M_sbAAAK: Received packet MESSAGE data 0
+2025-05-13 10:06:21,209 INFO QAmHEoNS-RX7M_sbAAAK: Sending packet MESSAGE data 0{"sid":"d_au2auBu8o6keTwAAAL"}
+2025-05-13 10:06:21,210 INFO 127.0.0.1 - - [13/May/2025 10:06:21] "POST /socket.io/?EIO=4&transport=polling&t=PR8vH-K&sid=QAmHEoNS-RX7M_sbAAAK HTTP/1.1" 200 -
+2025-05-13 10:06:21,211 INFO 127.0.0.1 - - [13/May/2025 10:06:21] "GET /socket.io/?EIO=4&transport=polling&t=PR8vH-N&sid=QAmHEoNS-RX7M_sbAAAK HTTP/1.1" 200 -
+2025-05-13 10:06:21,212 INFO QAmHEoNS-RX7M_sbAAAK: Received request to upgrade to websocket
+2025-05-13 10:06:21,220 INFO 127.0.0.1 - - [13/May/2025 10:06:21] "[35m[1mGET /socket.io/?EIO=4&transport=websocket&sid=QAmHEoNS-RX7M_sbAAAK HTTP/1.1[0m" 500 -
+2025-05-13 10:06:36,222 INFO QAmHEoNS-RX7M_sbAAAK: Sending packet CLOSE data None
+2025-05-13 10:06:36,223 INFO 127.0.0.1 - - [13/May/2025 10:06:36] "[31m[1mGET /socket.io/?EIO=4&transport=polling&t=PR8vH-U&sid=QAmHEoNS-RX7M_sbAAAK HTTP/1.1[0m" 400 -
+2025-05-13 10:06:36,231 INFO Invalid session QAmHEoNS-RX7M_sbAAAK
+2025-05-13 10:06:36,231 INFO 127.0.0.1 - - [13/May/2025 10:06:36] "[31m[1mPOST /socket.io/?EIO=4&transport=polling&t=PR8vLf3&sid=QAmHEoNS-RX7M_sbAAAK HTTP/1.1[0m" 400 -
+2025-05-13 10:06:37,198 INFO YC1T1wETGBh56HCYAAAM: Sending packet OPEN data {'sid': 'YC1T1wETGBh56HCYAAAM', 'upgrades': ['websocket'], 'pingTimeout': 10000, 'pingInterval': 5000, 'maxPayload': 1000000}
+2025-05-13 10:06:37,199 INFO 127.0.0.1 - - [13/May/2025 10:06:37] "GET /socket.io/?EIO=4&transport=polling&t=PR8vLuA HTTP/1.1" 200 -
+2025-05-13 10:06:37,205 INFO YC1T1wETGBh56HCYAAAM: Received packet MESSAGE data 0
+2025-05-13 10:06:37,206 INFO YC1T1wETGBh56HCYAAAM: Sending packet MESSAGE data 0{"sid":"QGunKC1A9rKKg5mfAAAN"}
+2025-05-13 10:06:37,207 INFO 127.0.0.1 - - [13/May/2025 10:06:37] "POST /socket.io/?EIO=4&transport=polling&t=PR8vLuI&sid=YC1T1wETGBh56HCYAAAM HTTP/1.1" 200 -
+2025-05-13 10:06:37,208 INFO YC1T1wETGBh56HCYAAAM: Received request to upgrade to websocket
+2025-05-13 10:06:37,212 INFO 127.0.0.1 - - [13/May/2025 10:06:37] "[35m[1mGET /socket.io/?EIO=4&transport=websocket&sid=YC1T1wETGBh56HCYAAAM HTTP/1.1[0m" 500 -
+2025-05-13 10:06:52,210 INFO YC1T1wETGBh56HCYAAAM: Sending packet CLOSE data None
+2025-05-13 10:06:52,212 INFO 127.0.0.1 - - [13/May/2025 10:06:52] "[31m[1mGET /socket.io/?EIO=4&transport=polling&t=PR8vLuJ&sid=YC1T1wETGBh56HCYAAAM HTTP/1.1[0m" 400 -
+2025-05-13 10:06:52,224 INFO Invalid session YC1T1wETGBh56HCYAAAM
+2025-05-13 10:06:52,224 INFO 127.0.0.1 - - [13/May/2025 10:06:52] "[31m[1mPOST /socket.io/?EIO=4&transport=polling&t=PR8vPYw&sid=YC1T1wETGBh56HCYAAAM HTTP/1.1[0m" 400 -
+2025-05-13 10:06:53,196 INFO K_qbiwpHQ-NJHWIkAAAO: Sending packet OPEN data {'sid': 'K_qbiwpHQ-NJHWIkAAAO', 'upgrades': ['websocket'], 'pingTimeout': 10000, 'pingInterval': 5000, 'maxPayload': 1000000}
+2025-05-13 10:06:53,196 INFO 127.0.0.1 - - [13/May/2025 10:06:53] "GET /socket.io/?EIO=4&transport=polling&t=PR8vPo7 HTTP/1.1" 200 -
+2025-05-13 10:06:53,204 INFO K_qbiwpHQ-NJHWIkAAAO: Received packet MESSAGE data 0
+2025-05-13 10:06:53,206 INFO K_qbiwpHQ-NJHWIkAAAO: Sending packet MESSAGE data 0{"sid":"Gw3ag-sW8X3JL8OsAAAP"}
+2025-05-13 10:06:53,206 INFO 127.0.0.1 - - [13/May/2025 10:06:53] "POST /socket.io/?EIO=4&transport=polling&t=PR8vPoG&sid=K_qbiwpHQ-NJHWIkAAAO HTTP/1.1" 200 -
+2025-05-13 10:06:53,207 INFO 127.0.0.1 - - [13/May/2025 10:06:53] "GET /socket.io/?EIO=4&transport=polling&t=PR8vPoG.0&sid=K_qbiwpHQ-NJHWIkAAAO HTTP/1.1" 200 -
+2025-05-13 10:06:53,214 INFO K_qbiwpHQ-NJHWIkAAAO: Received request to upgrade to websocket
+2025-05-13 10:06:53,219 INFO 127.0.0.1 - - [13/May/2025 10:06:53] "[35m[1mGET /socket.io/?EIO=4&transport=websocket&sid=K_qbiwpHQ-NJHWIkAAAO HTTP/1.1[0m" 500 -
+2025-05-13 10:07:08,218 INFO K_qbiwpHQ-NJHWIkAAAO: Sending packet CLOSE data None
+2025-05-13 10:07:08,219 INFO 127.0.0.1 - - [13/May/2025 10:07:08] "[31m[1mGET /socket.io/?EIO=4&transport=polling&t=PR8vPoQ&sid=K_qbiwpHQ-NJHWIkAAAO HTTP/1.1[0m" 400 -
+2025-05-13 10:07:08,228 INFO Invalid session K_qbiwpHQ-NJHWIkAAAO
+2025-05-13 10:07:08,228 INFO 127.0.0.1 - - [13/May/2025 10:07:08] "[31m[1mPOST /socket.io/?EIO=4&transport=polling&t=PR8vTT0&sid=K_qbiwpHQ-NJHWIkAAAO HTTP/1.1[0m" 400 -
+2025-05-13 10:07:09,197 INFO N1iNrHqgzwKE0PQvAAAQ: Sending packet OPEN data {'sid': 'N1iNrHqgzwKE0PQvAAAQ', 'upgrades': ['websocket'], 'pingTimeout': 10000, 'pingInterval': 5000, 'maxPayload': 1000000}
+2025-05-13 10:07:09,197 INFO 127.0.0.1 - - [13/May/2025 10:07:09] "GET /socket.io/?EIO=4&transport=polling&t=PR8vTi8 HTTP/1.1" 200 -
+2025-05-13 10:07:09,203 INFO N1iNrHqgzwKE0PQvAAAQ: Received packet MESSAGE data 0
+2025-05-13 10:07:09,204 INFO N1iNrHqgzwKE0PQvAAAQ: Sending packet MESSAGE data 0{"sid":"PvGIF-BWZFpRmII_AAAR"}
+2025-05-13 10:07:09,204 INFO 127.0.0.1 - - [13/May/2025 10:07:09] "POST /socket.io/?EIO=4&transport=polling&t=PR8vTiG&sid=N1iNrHqgzwKE0PQvAAAQ HTTP/1.1" 200 -
+2025-05-13 10:07:09,205 INFO N1iNrHqgzwKE0PQvAAAQ: Received request to upgrade to websocket
+2025-05-13 10:07:09,206 INFO 127.0.0.1 - - [13/May/2025 10:07:09] "GET /socket.io/?EIO=4&transport=polling&t=PR8vTiJ&sid=N1iNrHqgzwKE0PQvAAAQ HTTP/1.1" 200 -
+2025-05-13 10:07:09,210 INFO 127.0.0.1 - - [13/May/2025 10:07:09] "[35m[1mGET /socket.io/?EIO=4&transport=websocket&sid=N1iNrHqgzwKE0PQvAAAQ HTTP/1.1[0m" 500 -
+2025-05-13 10:07:24,217 INFO N1iNrHqgzwKE0PQvAAAQ: Sending packet CLOSE data None
+2025-05-13 10:07:24,219 INFO 127.0.0.1 - - [13/May/2025 10:07:24] "[31m[1mGET /socket.io/?EIO=4&transport=polling&t=PR8vTiO&sid=N1iNrHqgzwKE0PQvAAAQ HTTP/1.1[0m" 400 -
+2025-05-13 10:07:24,242 INFO Invalid session N1iNrHqgzwKE0PQvAAAQ
+2025-05-13 10:07:24,242 INFO 127.0.0.1 - - [13/May/2025 10:07:24] "[31m[1mPOST /socket.io/?EIO=4&transport=polling&t=PR8vXNE&sid=N1iNrHqgzwKE0PQvAAAQ HTTP/1.1[0m" 400 -
+2025-05-13 10:07:26,195 INFO u7TCzGvfR40DIQo0AAAS: Sending packet OPEN data {'sid': 'u7TCzGvfR40DIQo0AAAS', 'upgrades': ['websocket'], 'pingTimeout': 10000, 'pingInterval': 5000, 'maxPayload': 1000000}
+2025-05-13 10:07:26,196 INFO 127.0.0.1 - - [13/May/2025 10:07:26] "GET /socket.io/?EIO=4&transport=polling&t=PR8vXrl HTTP/1.1" 200 -
+2025-05-13 10:07:26,204 INFO u7TCzGvfR40DIQo0AAAS: Received packet MESSAGE data 0
+2025-05-13 10:07:26,210 INFO u7TCzGvfR40DIQo0AAAS: Received request to upgrade to websocket
+2025-05-13 10:07:26,211 INFO u7TCzGvfR40DIQo0AAAS: Sending packet MESSAGE data 0{"sid":"4tllX8zrMgwibSABAAAT"}
+2025-05-13 10:07:26,212 INFO 127.0.0.1 - - [13/May/2025 10:07:26] "POST /socket.io/?EIO=4&transport=polling&t=PR8vXru&sid=u7TCzGvfR40DIQo0AAAS HTTP/1.1" 200 -
+2025-05-13 10:07:26,218 INFO 127.0.0.1 - - [13/May/2025 10:07:26] "[35m[1mGET /socket.io/?EIO=4&transport=websocket&sid=u7TCzGvfR40DIQo0AAAS HTTP/1.1[0m" 500 -
+2025-05-13 10:07:41,211 INFO u7TCzGvfR40DIQo0AAAS: Received packet CLOSE data 
+2025-05-13 10:07:41,213 INFO 127.0.0.1 - - [13/May/2025 10:07:41] "POST /socket.io/?EIO=4&transport=polling&t=PR8vbWJ&sid=u7TCzGvfR40DIQo0AAAS HTTP/1.1" 200 -
+2025-05-13 10:07:41,217 INFO 127.0.0.1 - - [13/May/2025 10:07:41] "[31m[1mGET /socket.io/?EIO=4&transport=polling&t=PR8vXrv&sid=u7TCzGvfR40DIQo0AAAS HTTP/1.1[0m" 400 -
+2025-05-13 10:07:42,471 INFO jBrWSSxRiIh5ombzAAAU: Sending packet OPEN data {'sid': 'jBrWSSxRiIh5ombzAAAU', 'upgrades': ['websocket'], 'pingTimeout': 10000, 'pingInterval': 5000, 'maxPayload': 1000000}
+2025-05-13 10:07:42,472 INFO 127.0.0.1 - - [13/May/2025 10:07:42] "GET /socket.io/?EIO=4&transport=polling&t=PR8vbq1 HTTP/1.1" 200 -
+2025-05-13 10:07:42,482 INFO jBrWSSxRiIh5ombzAAAU: Received packet MESSAGE data 0
+2025-05-13 10:07:42,483 INFO 127.0.0.1 - - [13/May/2025 10:07:42] "GET /socket.io/?EIO=4&transport=polling&t=PR8vbqC&sid=jBrWSSxRiIh5ombzAAAU HTTP/1.1" 200 -
+2025-05-13 10:07:42,483 INFO jBrWSSxRiIh5ombzAAAU: Sending packet MESSAGE data 0{"sid":"J9a82mTuIvxytnz2AAAV"}
+2025-05-13 10:07:42,484 INFO jBrWSSxRiIh5ombzAAAU: Received request to upgrade to websocket
+2025-05-13 10:07:42,484 INFO 127.0.0.1 - - [13/May/2025 10:07:42] "POST /socket.io/?EIO=4&transport=polling&t=PR8vbqA&sid=jBrWSSxRiIh5ombzAAAU HTTP/1.1" 200 -
+2025-05-13 10:07:42,491 INFO 127.0.0.1 - - [13/May/2025 10:07:42] "[35m[1mGET /socket.io/?EIO=4&transport=websocket&sid=jBrWSSxRiIh5ombzAAAU HTTP/1.1[0m" 500 -
+2025-05-13 10:07:42,889 INFO jBrWSSxRiIh5ombzAAAU: Received packet CLOSE data 
+2025-05-13 10:07:42,889 INFO 127.0.0.1 - - [13/May/2025 10:07:42] "POST /socket.io/?EIO=4&transport=polling&t=PR8vbv-&sid=jBrWSSxRiIh5ombzAAAU HTTP/1.1" 200 -
+2025-05-13 10:07:43,003 INFO 127.0.0.1 - - [13/May/2025 10:07:43] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2025-05-13 10:07:43,067 INFO 127.0.0.1 - - [13/May/2025 10:07:43] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-05-13 10:07:43,068 INFO 127.0.0.1 - - [13/May/2025 10:07:43] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-05-13 10:07:43,114 INFO 127.0.0.1 - - [13/May/2025 10:07:43] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-05-13 10:07:43,125 INFO 127.0.0.1 - - [13/May/2025 10:07:43] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-05-13 10:08:03,347 INFO Redis test: test_value
+2025-05-13 10:08:12,076 INFO Redis test: test_value
+2025-05-13 10:09:31,292 INFO Redis test: test_value
+2025-05-13 10:09:38,757 INFO Redis test: test_value
+2025-05-13 10:09:52,498 INFO Redis test: test_value
+2025-05-13 10:09:52,501 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-13 10:09:52,501 INFO [33mPress CTRL+C to quit[0m
+2025-05-13 10:09:52,501 INFO  * Restarting with watchdog (fsevents)
+2025-05-13 10:09:53,274 INFO Redis test: test_value
+2025-05-13 10:09:53,276 WARNING  * Debugger is active!
+2025-05-13 10:09:53,291 INFO  * Debugger PIN: 310-432-375
+2025-05-13 10:09:56,620 INFO 127.0.0.1 - - [13/May/2025 10:09:56] "POST /login HTTP/1.1" 200 -
+2025-05-13 10:09:56,663 INFO wiWzAANTkm_jTFNSAAAA: Sending packet OPEN data {'sid': 'wiWzAANTkm_jTFNSAAAA', 'upgrades': ['websocket'], 'pingTimeout': 10000, 'pingInterval': 5000, 'maxPayload': 1000000}
+2025-05-13 10:09:56,664 INFO 127.0.0.1 - - [13/May/2025 10:09:56] "GET /socket.io/?EIO=4&transport=polling&t=PR8w6ap HTTP/1.1" 200 -
+2025-05-13 10:09:56,693 INFO wiWzAANTkm_jTFNSAAAA: Received packet MESSAGE data 0
+2025-05-13 10:09:56,696 INFO 127.0.0.1 - - [13/May/2025 10:09:56] "GET /socket.io/?EIO=4&transport=polling&t=PR8w6bF&sid=wiWzAANTkm_jTFNSAAAA HTTP/1.1" 200 -
+2025-05-13 10:09:56,695 INFO wiWzAANTkm_jTFNSAAAA: Sending packet MESSAGE data 0{"sid":"KS1TgC2VbHjuWNBQAAAB"}
+2025-05-13 10:09:56,700 INFO 127.0.0.1 - - [13/May/2025 10:09:56] "POST /socket.io/?EIO=4&transport=polling&t=PR8w6bE&sid=wiWzAANTkm_jTFNSAAAA HTTP/1.1" 200 -
+2025-05-13 10:09:56,698 INFO wiWzAANTkm_jTFNSAAAA: Received request to upgrade to websocket
+2025-05-13 10:09:56,716 INFO 127.0.0.1 - - [13/May/2025 10:09:56] "[32mGET /favicon.ico HTTP/1.1[0m" 302 -
+2025-05-13 10:09:56,718 INFO 127.0.0.1 - - [13/May/2025 10:09:56] "[35m[1mGET /socket.io/?EIO=4&transport=websocket&sid=wiWzAANTkm_jTFNSAAAA HTTP/1.1[0m" 500 -
+2025-05-13 10:09:56,860 INFO 127.0.0.1 - - [13/May/2025 10:09:56] "GET /login HTTP/1.1" 200 -
+2025-05-13 10:10:10,063 INFO 127.0.0.1 - - [13/May/2025 10:10:10] "[32mGET /practice_exam HTTP/1.1[0m" 302 -
+2025-05-13 10:10:10,064 INFO wiWzAANTkm_jTFNSAAAA: Received packet CLOSE data 
+2025-05-13 10:10:10,065 INFO 127.0.0.1 - - [13/May/2025 10:10:10] "POST /socket.io/?EIO=4&transport=polling&t=PR8w9ry&sid=wiWzAANTkm_jTFNSAAAA HTTP/1.1" 200 -
+2025-05-13 10:10:10,069 INFO 127.0.0.1 - - [13/May/2025 10:10:10] "GET /login HTTP/1.1" 200 -
+2025-05-13 10:10:10,096 INFO dPpguhorrLlGfnSmAAAC: Sending packet OPEN data {'sid': 'dPpguhorrLlGfnSmAAAC', 'upgrades': ['websocket'], 'pingTimeout': 10000, 'pingInterval': 5000, 'maxPayload': 1000000}
+2025-05-13 10:10:10,097 INFO 127.0.0.1 - - [13/May/2025 10:10:10] "GET /socket.io/?EIO=4&transport=polling&t=PR8w9sj HTTP/1.1" 200 -
+2025-05-13 10:10:10,116 INFO dPpguhorrLlGfnSmAAAC: Received request to upgrade to websocket
+2025-05-13 10:10:10,118 INFO 127.0.0.1 - - [13/May/2025 10:10:10] "[32mGET /favicon.ico HTTP/1.1[0m" 302 -
+2025-05-13 10:10:10,119 INFO dPpguhorrLlGfnSmAAAC: Received packet MESSAGE data 0
+2025-05-13 10:10:10,124 INFO 127.0.0.1 - - [13/May/2025 10:10:10] "[35m[1mGET /socket.io/?EIO=4&transport=websocket&sid=dPpguhorrLlGfnSmAAAC HTTP/1.1[0m" 500 -
+2025-05-13 10:10:10,125 INFO dPpguhorrLlGfnSmAAAC: Sending packet MESSAGE data 0{"sid":"MN5CrN_J5sleIARoAAAD"}
+2025-05-13 10:10:10,126 INFO 127.0.0.1 - - [13/May/2025 10:10:10] "POST /socket.io/?EIO=4&transport=polling&t=PR8w9sq&sid=dPpguhorrLlGfnSmAAAC HTTP/1.1" 200 -
+2025-05-13 10:10:10,131 INFO 127.0.0.1 - - [13/May/2025 10:10:10] "GET /login HTTP/1.1" 200 -
+2025-05-13 10:10:11,724 INFO 127.0.0.1 - - [13/May/2025 10:10:11] "[31m[1mGET /socket.io/?EIO=4&transport=polling&t=PR8w6bX&sid=wiWzAANTkm_jTFNSAAAA HTTP/1.1[0m" 400 -
+2025-05-13 10:10:25,128 INFO dPpguhorrLlGfnSmAAAC: Sending packet CLOSE data None
+2025-05-13 10:10:25,128 INFO 127.0.0.1 - - [13/May/2025 10:10:25] "[31m[1mGET /socket.io/?EIO=4&transport=polling&t=PR8w9sq.0&sid=dPpguhorrLlGfnSmAAAC HTTP/1.1[0m" 400 -
+2025-05-13 10:10:25,138 ERROR Invalid session dPpguhorrLlGfnSmAAAC (further occurrences of this error will be logged with level INFO)
+2025-05-13 10:10:25,138 INFO 127.0.0.1 - - [13/May/2025 10:10:25] "[31m[1mPOST /socket.io/?EIO=4&transport=polling&t=PR8wDXk&sid=dPpguhorrLlGfnSmAAAC HTTP/1.1[0m" 400 -
+2025-05-13 10:10:27,171 INFO NcWMduqHkZgA2h3FAAAE: Sending packet OPEN data {'sid': 'NcWMduqHkZgA2h3FAAAE', 'upgrades': ['websocket'], 'pingTimeout': 10000, 'pingInterval': 5000, 'maxPayload': 1000000}
+2025-05-13 10:10:27,172 INFO 127.0.0.1 - - [13/May/2025 10:10:27] "GET /socket.io/?EIO=4&transport=polling&t=PR8wE1T HTTP/1.1" 200 -
+2025-05-13 10:10:27,180 INFO NcWMduqHkZgA2h3FAAAE: Received packet MESSAGE data 0
+2025-05-13 10:10:27,181 INFO NcWMduqHkZgA2h3FAAAE: Sending packet MESSAGE data 0{"sid":"bDuFd8Bml9jrBEd7AAAF"}
+2025-05-13 10:10:27,182 INFO 127.0.0.1 - - [13/May/2025 10:10:27] "POST /socket.io/?EIO=4&transport=polling&t=PR8wE1d&sid=NcWMduqHkZgA2h3FAAAE HTTP/1.1" 200 -
+2025-05-13 10:10:27,183 INFO NcWMduqHkZgA2h3FAAAE: Received request to upgrade to websocket
+2025-05-13 10:10:27,185 INFO 127.0.0.1 - - [13/May/2025 10:10:27] "GET /socket.io/?EIO=4&transport=polling&t=PR8wE1e&sid=NcWMduqHkZgA2h3FAAAE HTTP/1.1" 200 -
+2025-05-13 10:10:27,193 INFO 127.0.0.1 - - [13/May/2025 10:10:27] "[35m[1mGET /socket.io/?EIO=4&transport=websocket&sid=NcWMduqHkZgA2h3FAAAE HTTP/1.1[0m" 500 -
+2025-05-13 10:10:36,389 INFO 127.0.0.1 - - [13/May/2025 10:10:36] "[32mGET /practice_exam HTTP/1.1[0m" 302 -
+2025-05-13 10:10:36,390 INFO NcWMduqHkZgA2h3FAAAE: Received packet CLOSE data 
+2025-05-13 10:10:36,391 INFO 127.0.0.1 - - [13/May/2025 10:10:36] "POST /socket.io/?EIO=4&transport=polling&t=PR8wGHK&sid=NcWMduqHkZgA2h3FAAAE HTTP/1.1" 200 -
+2025-05-13 10:10:36,398 INFO 127.0.0.1 - - [13/May/2025 10:10:36] "GET /login HTTP/1.1" 200 -
+2025-05-13 10:10:36,426 INFO TsFHgfyzvccPmpjIAAAG: Sending packet OPEN data {'sid': 'TsFHgfyzvccPmpjIAAAG', 'upgrades': ['websocket'], 'pingTimeout': 10000, 'pingInterval': 5000, 'maxPayload': 1000000}
+2025-05-13 10:10:36,427 INFO 127.0.0.1 - - [13/May/2025 10:10:36] "GET /socket.io/?EIO=4&transport=polling&t=PR8wGI7 HTTP/1.1" 200 -
+2025-05-13 10:10:36,447 INFO 127.0.0.1 - - [13/May/2025 10:10:36] "[32mGET /favicon.ico HTTP/1.1[0m" 302 -
+2025-05-13 10:10:36,449 INFO TsFHgfyzvccPmpjIAAAG: Received packet MESSAGE data 0
+2025-05-13 10:10:36,452 INFO TsFHgfyzvccPmpjIAAAG: Sending packet MESSAGE data 0{"sid":"matn7ME3MXwe1IiFAAAH"}
+2025-05-13 10:10:36,452 INFO 127.0.0.1 - - [13/May/2025 10:10:36] "POST /socket.io/?EIO=4&transport=polling&t=PR8wGIE&sid=TsFHgfyzvccPmpjIAAAG HTTP/1.1" 200 -
+2025-05-13 10:10:36,452 INFO TsFHgfyzvccPmpjIAAAG: Received request to upgrade to websocket
+2025-05-13 10:10:36,455 INFO 127.0.0.1 - - [13/May/2025 10:10:36] "[35m[1mGET /socket.io/?EIO=4&transport=websocket&sid=TsFHgfyzvccPmpjIAAAG HTTP/1.1[0m" 500 -
+2025-05-13 10:10:36,455 INFO 127.0.0.1 - - [13/May/2025 10:10:36] "GET /login HTTP/1.1" 200 -
+2025-05-13 10:10:42,195 INFO 127.0.0.1 - - [13/May/2025 10:10:42] "[31m[1mGET /socket.io/?EIO=4&transport=polling&t=PR8wE1q&sid=NcWMduqHkZgA2h3FAAAE HTTP/1.1[0m" 400 -
+2025-05-13 10:11:32,010 INFO Redis test: test_value
+2025-05-13 10:11:32,013 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-13 10:11:32,013 INFO [33mPress CTRL+C to quit[0m
+2025-05-13 10:11:32,013 INFO  * Restarting with watchdog (fsevents)
+2025-05-13 10:11:32,763 INFO Redis test: test_value
+2025-05-13 10:11:32,765 WARNING  * Debugger is active!
+2025-05-13 10:11:32,774 INFO  * Debugger PIN: 310-432-375
+2025-05-13 10:28:38,511 INFO 127.0.0.1 - - [13/May/2025 10:28:38] "[32mGET / HTTP/1.1[0m" 302 -
+2025-05-13 10:28:38,531 INFO 127.0.0.1 - - [13/May/2025 10:28:38] "GET /login HTTP/1.1" 200 -
+2025-05-13 10:28:38,669 INFO qWOWW_o6nIxIQujAAAAA: Sending packet OPEN data {'sid': 'qWOWW_o6nIxIQujAAAAA', 'upgrades': ['websocket'], 'pingTimeout': 10000, 'pingInterval': 5000, 'maxPayload': 1000000}
+2025-05-13 10:28:38,670 INFO 127.0.0.1 - - [13/May/2025 10:28:38] "GET /socket.io/?EIO=4&transport=polling&t=PR8-OWB HTTP/1.1" 200 -
+2025-05-13 10:28:38,742 INFO qWOWW_o6nIxIQujAAAAA: Received packet MESSAGE data 0
+2025-05-13 10:28:38,743 INFO qWOWW_o6nIxIQujAAAAA: Sending packet MESSAGE data 0{"sid":"ZUALg1B0H6y-eRs1AAAB"}
+2025-05-13 10:28:38,743 INFO 127.0.0.1 - - [13/May/2025 10:28:38] "POST /socket.io/?EIO=4&transport=polling&t=PR8-OXJ&sid=qWOWW_o6nIxIQujAAAAA HTTP/1.1" 200 -
+2025-05-13 10:28:38,786 INFO qWOWW_o6nIxIQujAAAAA: Received request to upgrade to websocket
+2025-05-13 10:28:38,794 INFO 127.0.0.1 - - [13/May/2025 10:28:38] "[32mGET /favicon.ico HTTP/1.1[0m" 302 -
+2025-05-13 10:28:38,808 INFO 127.0.0.1 - - [13/May/2025 10:28:38] "GET /login HTTP/1.1" 200 -
+2025-05-13 10:28:38,813 INFO 127.0.0.1 - - [13/May/2025 10:28:38] "[35m[1mGET /socket.io/?EIO=4&transport=websocket&sid=qWOWW_o6nIxIQujAAAAA HTTP/1.1[0m" 500 -
+2025-05-13 12:38:28,981 INFO Redis test: test_value
+2025-05-13 12:38:28,984 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-13 12:38:28,984 INFO [33mPress CTRL+C to quit[0m
+2025-05-13 12:38:28,984 INFO  * Restarting with watchdog (fsevents)
+2025-05-13 12:38:29,678 INFO Redis test: test_value
+2025-05-13 12:38:29,680 WARNING  * Debugger is active!
+2025-05-13 12:38:29,691 INFO  * Debugger PIN: 310-432-375
+2025-05-13 12:38:29,703 INFO CaR7eNsXpkPmWok1AAAA: Sending packet OPEN data {'sid': 'CaR7eNsXpkPmWok1AAAA', 'upgrades': ['websocket'], 'pingTimeout': 10000, 'pingInterval': 5000, 'maxPayload': 1000000}
+2025-05-13 12:38:29,703 INFO 127.0.0.1 - - [13/May/2025 12:38:29] "GET /socket.io/?EIO=4&transport=polling&t=PR9S6TX HTTP/1.1" 200 -
+2025-05-13 12:38:29,717 INFO CaR7eNsXpkPmWok1AAAA: Received packet MESSAGE data 0
+2025-05-13 12:38:29,718 INFO CaR7eNsXpkPmWok1AAAA: Sending packet MESSAGE data 0{"sid":"Mpwb-Cm5nilNc99cAAAB"}
+2025-05-13 12:38:29,718 INFO 127.0.0.1 - - [13/May/2025 12:38:29] "POST /socket.io/?EIO=4&transport=polling&t=PR9S6dE&sid=CaR7eNsXpkPmWok1AAAA HTTP/1.1" 200 -
+2025-05-13 12:38:29,725 INFO 127.0.0.1 - - [13/May/2025 12:38:29] "GET /socket.io/?EIO=4&transport=polling&t=PR9S6dQ&sid=CaR7eNsXpkPmWok1AAAA HTTP/1.1" 200 -
+2025-05-13 12:38:29,725 INFO CaR7eNsXpkPmWok1AAAA: Received request to upgrade to websocket
+2025-05-13 12:38:29,731 INFO 127.0.0.1 - - [13/May/2025 12:38:29] "[35m[1mGET /socket.io/?EIO=4&transport=websocket&sid=CaR7eNsXpkPmWok1AAAA HTTP/1.1[0m" 500 -
+2025-05-14 11:29:08,175 INFO Redis test: test_value

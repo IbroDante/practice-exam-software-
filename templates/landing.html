@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="jumbotron text-center">
+        <h1 class="display-4">Welcome to Practice Exams</h1>
+        <p class="lead">Test your knowledge with our customizable practice exams</p>
+        <hr class="my-4">
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5><i class="bi bi-clock-history"></i> Timed Exams</h5>
+                        <p>Simulate real exam conditions with our timer feature</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5><i class="bi bi-bar-chart"></i> Detailed Analytics</h5>
+                        <p>Review your results with comprehensive answer explanations</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5><i class="bi bi-gear"></i> Customizable Tests</h5>
+                        <p>Choose your question count, categories, and duration</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="mt-4">
+            <a href="{{ url_for('login') }}" class="btn btn-primary btn-lg mx-2">
+                Get Started
+            </a>
+            <a href="{{ url_for('register') }}" class="btn btn-outline-secondary btn-lg mx-2">
+                Create Account
+            </a>
+        </div>
+    </div>
+</div>
+{% endblock %}

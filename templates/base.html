@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}iExam App{% endblock %}</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #e9ecef, #f8f9fa);
+            min-height: 100vh;
+        }
+        .navbar {
+            margin-bottom: 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        .navbar-brand {
+            font-weight: bold;
+            color: #007bff !important;
+        }
+        .container-fluid {
+            padding: 0 20px;
+        }
+        .content-wrapper {
+            width: 100%;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="{{ url_for('home') }}">iExam App</a>
+        </div>
+    </nav>
+    <div class="content-wrapper">
+        {% block content %}{% endblock %}
+    </div>
+    
+<!-- In base.html -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.1/socket.io.js"></script>
+<script type="text/javascript">
+    var socket = io.connect('http://' + document.domain + ':' + location.port);
+    
+    socket.on('connect', function() {
+        console.log('Connected to SocketIO server');
+    });
+    
+    socket.on('force_logout', function(data) {
+        console.log('Received force_logout event:', data);
+        // Skip logout for admin users (assuming admin pages are under /admin/)
+        if (window.location.pathname.startsWith('/admin/')) {
+            console.log('Admin session preserved, ignoring force_logout');
+            return;
+        }
+        setTimeout(function() {
+            localStorage.clear();
+            sessionStorage.clear();
+            alert('Your session has been reset by an admin. You will be logged out.');
+            window.location.href = "{{ url_for('login') }}";
+        }, 3000);
+    });
+</script>
+
+    <!-- Global Flashed Messages with SweetAlert2 -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% if messages %}
+                    {% for category, message in messages %}
+                        Swal.fire({
+                            title: '{{ category | capitalize }}',
+                            text: '{{ message }}',
+                            icon: '{{ "success" if category == "success" else "error" if category == "danger" else "warning" if category == "warning" else "info" }}',
+                            confirmButtonText: 'OK',
+                            confirmButtonColor: '#007bff',
+                            timer: {% if category == "success" %}2000{% else %}null{% endif %},
+                            timerProgressBar: {% if category == "success" %}true{% else %}false{% endif %}
+                        });
+                    {% endfor %}
+                {% endif %}
+            {% endwith %}
+        });
+    </script>
+
+
+    {% block scripts %}{% endblock %}
+</body>
+</html>

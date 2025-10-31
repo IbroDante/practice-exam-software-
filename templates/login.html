@@ -1,0 +1,153 @@
+{% extends 'base.html' %}
+{% block title %}Login - iExam App{% endblock %}
+{% block content %}
+<div class="login-container d-flex flex-column align-items-center justify-content-center" style="min-height: 100vh; width: 100vw; background: linear-gradient(135deg, #e9ecef, #f8f9fa);">
+    <!-- Login Card -->
+    <div class="card border-0 shadow-lg w-100" style="max-width: 400px; border-radius: 20px; overflow: hidden; margin: 20px;">
+        <!-- Header -->
+        <div class="card-header bg-gradient-primary text-white text-center py-4">
+            <h5 class="mb-1 fw-bold">Welcome Back!</h5>
+            <p class="mb-0 text-light fs-6">iExam Portal Login</p>
+        </div>
+
+        <!-- Card Body -->
+        <div class="card-body p-4">
+            <form method="post" id="login-form">
+                <!-- Toggle Switch for User/Admin -->
+                <div class="d-flex justify-content-center mb-4">
+                    <div class="form-check form-switch">
+                        <input class="form-check-input" type="checkbox" id="loginMode" name="login_mode" value="admin">
+                        <label class="form-check-label fw-medium text-dark" for="loginMode" id="loginModeLabel">User</label>
+                    </div>
+                </div>
+
+                <!-- Username/Registration Number Field -->
+                <div class="mb-4">
+                    <label for="username" class="form-label fw-medium text-dark">Username/Registration Number</label>
+                    <div class="input-group">
+                        <span class="input-group-text bg-light"><i class="fas fa-user"></i></span>
+                        <input type="text" class="form-control" id="username" name="username" placeholder="e.g., REG12345" required>
+                    </div>
+                </div>
+
+                <!-- Password Field (Hidden by Default, Shown for Admin) -->
+                <div class="mb-4" id="passwordField" style="display: none;">
+                    <label for="password" class="form-label fw-medium text-dark">Password</label>
+                    <div class="input-group">
+                        <span class="input-group-text bg-light"><i class="fas fa-lock"></i></span>
+                        <input type="password" class="form-control" id="password" name="password" placeholder="Enter admin password">
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn btn-primary w-100 shadow-sm" id="login-btn">
+                    <i class="fas fa-sign-in-alt me-2"></i>Log In
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<style>
+    .login-container {
+        padding: 0;
+        margin: 0;
+        overflow: hidden;
+    }
+    .bg-gradient-primary {
+        background: linear-gradient(135deg, #007bff, #00b4db);
+    }
+    .card {
+        transition: transform 0.3s ease;
+    }
+    .card:hover {
+        transform: scale(1.02);
+    }
+    .btn {
+        transition: all 0.3s ease;
+        padding: 10px 20px;
+        border-radius: 10px;
+    }
+    .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+    .form-check-input {
+        cursor: pointer;
+    }
+    .form-check-label {
+        font-size: 1.1rem;
+    }
+    .input-group-text {
+        border-radius: 0.375rem 0 0 0.375rem;
+    }
+    @media (max-width: 576px) {
+        .card {
+            margin: 15px;
+            max-width: 90%;
+        }
+        .card-body {
+            padding: 2rem 1.5rem;
+        }
+        .fs-6 {
+            font-size: 0.9rem !important;
+        }
+        .form-label {
+            font-size: 0.9rem;
+        }
+        .btn {
+            padding: 8px 16px;
+        }
+    }
+</style>
+
+<script>
+    const loginModeToggle = document.getElementById('loginMode');
+    const loginModeLabel = document.getElementById('loginModeLabel');
+    const passwordField = document.getElementById('passwordField');
+    const form = document.getElementById('login-form');
+
+    loginModeToggle.addEventListener('change', () => {
+        if (loginModeToggle.checked) {
+            loginModeLabel.textContent = 'Admin';
+            passwordField.style.display = 'block';
+            document.getElementById('password').setAttribute('required', 'required');
+        } else {
+            loginModeLabel.textContent = 'User';
+            passwordField.style.display = 'none';
+            document.getElementById('password').removeAttribute('required');
+        }
+    });
+
+    // Handle flashed messages with SweetAlert2
+    `{% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+            {% for category, message in messages %}
+                Swal.fire({
+                    title: '{{ category | capitalize }}',
+                    text: '{{ message }}',
+                    icon: '{{ "success" if category == "success" else "error" if category == "danger" else "warning" if category == "warning" else "info" }}',
+                    confirmButtonText: 'OK',
+                    confirmButtonColor: '#007bff',
+                    timer: {% if category == "success" %}2000{% else %}null{% endif %},
+                    timerProgressBar: {% if category == "success" %}true{% else %}false{% endif %}
+                });
+            {% endfor %}
+        {% endif %}
+    {% endwith %}`
+
+    form.addEventListener('submit', (e) => {
+        const username = document.getElementById('username').value.trim();
+        if (!username) {
+            e.preventDefault();
+            Swal.fire({
+                title: 'Error',
+                text: 'Username/Registration Number is required!',
+                icon: 'error',
+                confirmButtonText: 'OK',
+                confirmButtonColor: '#dc3545'
+            });
+        }
+    });
+</script>
+{% endblock %}
